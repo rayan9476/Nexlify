@@ -60,7 +60,7 @@ export default function Navbar() {
               : "bg-transparent border-b border-transparent"
           }`}
       >
-        <div className="max-w-7xl 2mxl:max-w-full mx-auto flex items-center justify-between">
+        <div className="max-w-7xl 4xl:max-w-full mx-auto flex items-center justify-between">
           {/* Logo */}
           <div className="w-[140px] xl:w-[160px]  3xl:w-[220px] flex items-center">
             <img
@@ -71,7 +71,7 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden lg:flex items-center gap-8">
+          {/* <nav className="hidden lg:flex items-center gap-8">
             {navLinks.map((link) => (
               <li
                 key={link.label}
@@ -84,6 +84,21 @@ export default function Navbar() {
                 <span className="absolute -bottom-1 left-0 w-0 h-[1.5px] bg-[#4CAF4F] group-hover:w-full transition-all duration-300 rounded-full" />
               </li>
             ))}
+          </nav> */}
+          <nav className="hidden lg:flex items-center">
+            <ul className="flex items-center gap-8 list-none m-0 p-0">
+              {navLinks.map((link) => (
+                <li
+                  key={link.label}
+                  onClick={(e) => handleNavClick(e, link.target)}
+                  data-cursor="pointer"
+                  className="text-zinc-400 cursor-pointer hover:text-white text-sm xl:text-base 2xl:text-lg 3xl:text-2xl font-medium tracking-wide transition-colors duration-200 relative group"
+                >
+                  {link.label}
+                  <span className="absolute -bottom-1 left-0 w-0 h-[1.5px] bg-[#4CAF4F] group-hover:w-full transition-all duration-300 rounded-full" />
+                </li>
+              ))}
+            </ul>
           </nav>
 
           {/* Desktop CTA */}

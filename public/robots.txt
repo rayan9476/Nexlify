@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nexlify.com/sitemap.xml
+Sitemap: https://nexlify-bice.vercel.app/sitemap.xml

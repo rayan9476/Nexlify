@@ -81,7 +81,7 @@ export default function OurWorksSection({ id }) {
           id={id}
           className="bg-black py-24 px-[var(--section-padding-x)] lg:px-[var(--section-padding-lg)] xl:px-[var(--section-padding-xl)]"
         >
-          <div className="max-w-7xl  2mxl:max-w-full mx-auto">
+          <div className="max-w-7xl  4xl:max-w-full mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}

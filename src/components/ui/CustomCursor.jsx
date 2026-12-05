@@ -1,5 +1,4 @@
-import { useEffect, useRef } from "react";
-import gsap from "gsap";
+import { useRef } from "react";
 import { useCustomCursor } from "../hooks/useCustomCursor";
 
 export default function CustomCursor() {
@@ -20,7 +19,7 @@ export default function CustomCursor() {
 
       <div
         ref={ballRef}
-        className="fixed top-0 left-0 z-[9998] pointer-events-none"
+        className="fixed opacity-0 top-0 left-0 z-[9998] pointer-events-none"
         style={{ transform: "translate(-50%, -50%)" }}
       >
         <div

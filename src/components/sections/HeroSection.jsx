@@ -142,7 +142,7 @@ export default function HeroSection({ id }) {
       id={id}
       className="relative w-full py-16 lg:py-28 overflow-hidden  px-[var(--section-padding-x)] lg:px-[var(--section-padding-lg)] xl:px-[var(--section-padding-xl)]"
     >
-      <div className="w-full  max-w-7xl  2mxl:max-w-full mx-auto ">
+      <div className="w-full  max-w-7xl  4xl:max-w-full mx-auto ">
         <div className="relative w-full min-h-[85vh] flex items-center">
           <div className="flex flex-col lg:flex-row gap-4 md:gap-12 lg:gap-0 items-center justify-between w-full">
             {/* Left content */}
