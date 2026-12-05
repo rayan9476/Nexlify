@@ -12,9 +12,9 @@ createRoot(document.getElementById("root")).render(
     <LenisProvider>
       <BrowserRouter>
         <GlobalUI>
-          <RouteChangeStairs>
-            <App />
-          </RouteChangeStairs>
+          {/* <RouteChangeStairs> */}
+          <App />
+          {/* </RouteChangeStairs> */}
         </GlobalUI>
       </BrowserRouter>
     </LenisProvider>

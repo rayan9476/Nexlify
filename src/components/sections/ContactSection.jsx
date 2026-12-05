@@ -171,7 +171,7 @@ export default function ContactSection({ id }) {
       {/* Background glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-[#4CAF4F]/6 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="max-w-7xl 2mxl:max-w-full mx-auto relative z-10">
+      <div className="max-w-7xl 4xl:max-w-full mx-auto relative z-10">
         {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

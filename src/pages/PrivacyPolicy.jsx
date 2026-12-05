@@ -448,7 +448,8 @@ export default function PrivacyPolicy() {
         <motion.div
           variants={fadeUp}
           initial="hidden"
-          animate={isLoaded ? "routeShow" : loaded ? "show" : "hidden"}
+          // animate={isLoaded ? "routeShow" : loaded ? "show" : "hidden"}
+          animate={loaded ? "show" : "hidden"}
           custom={0}
           className="mb-12"
         >
@@ -471,7 +472,8 @@ export default function PrivacyPolicy() {
               key={section.title}
               variants={fadeUp}
               initial="hidden"
-              animate={isLoaded ? "routeShow" : loaded ? "show" : "hidden"}
+              // animate={isLoaded ? "routeShow" : loaded ? "show" : "hidden"}
+              animate={loaded ? "show" : "hidden"}
               custom={i + 1}
             >
               <h2 className="text-white text-xl xl:text-2xl 3xl:text-3xl font-semibold mb-3">
@@ -484,7 +486,8 @@ export default function PrivacyPolicy() {
           <motion.div
             variants={fadeUp}
             initial="hidden"
-            animate={isLoaded ? "routeShow" : loaded ? "show" : "hidden"}
+            // animate={isLoaded ? "routeShow" : loaded ? "show" : "hidden"}
+            animate={loaded ? "show" : "hidden"}
             custom={sections.length + 1}
           >
             <div className="w-full h-px bg-white/10" />
@@ -499,7 +502,8 @@ export default function PrivacyPolicy() {
         <motion.div
           variants={fadeUp}
           initial="hidden"
-          animate={isLoaded ? "routeShow" : loaded ? "show" : "hidden"}
+          // animate={isLoaded ? "routeShow" : loaded ? "show" : "hidden"}
+          animate={loaded ? "show" : "hidden"}
           custom={sections.length + 2}
         >
           <Link

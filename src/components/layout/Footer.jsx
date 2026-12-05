@@ -26,7 +26,7 @@ export default function FooterSection({ id }) {
       id={id}
       className=" border-t border-white/10 pt-16 pb-8  px-[var(--section-padding-x)] lg:px-[var(--section-padding-lg)] xl:px-[var(--section-padding-xl)]"
     >
-      <div className="max-w-7xl  2mxl:max-w-full mx-auto">
+      <div className="max-w-7xl  4xl:max-w-full mx-auto">
         <div className="grid md:grid-cols-4 gap-12 mb-16">
           <div className="md:col-span-2">
             <img

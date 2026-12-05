@@ -148,7 +148,7 @@ export default function ServicesSection({ id }) {
         {/* Background glow */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#4CAF4F]/5 rounded-full blur-[120px] pointer-events-none" />
 
-        <div className="max-w-7xl  2mxl:max-w-full  mx-auto relative z-10">
+        <div className="max-w-7xl  4xl:max-w-full  mx-auto relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
