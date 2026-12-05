@@ -1,5 +1,4 @@
-import { useEffect, useRef } from "react";
-import gsap from "gsap";
+import { useRef } from "react";
 import { useCustomCursor } from "../hooks/useCustomCursor";
 
 export default function CustomCursor() {
